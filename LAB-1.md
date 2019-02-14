@@ -1,28 +1,36 @@
 
 ## TEAM DETAILS:
-1. NAME: Aashish Thota
+**1. NAME**: Aashish Thota
 
-   CLASS ID: 37
+   **CLASS ID:** 37
 
-   TEAM NUMBER: 9
+   **TEAM NUMBER:** 9
 
-2. NAME: Nikhil Shravan Krishna Sanka
+**2. NAME**: Nikhil Shravan Krishna Sanka
 
-   CLASS ID: 34
+   **CLASS ID**: 34
 
-   TEAM NUMBER: 9
+   **TEAM NUMBER**: 9
 
-3. NAME: Sri Venkat Sumanth Sanakkayala
+**3. NAME:** Sri Venkat Sumanth Sanakkayala
 
-   CLASS ID: 33
+   **CLASS ID**: 33
 
-   TEAM NUMBER: 9
+   **TEAM NUMBER** : 9
 
-## OBJECTIVE:
+**OBJECTIVE**:
+
+***
+
+
 The main objective of this lab assignment is to focus on basic python topics like list, classes, dictionary, inheritance etc. 
 
-1) Transaction Problem :
+**1) Transaction Problem **:
+
+***
+
 Objective : Write a program that computes the net amount of a bank account based a transaction log from console input. 
+
 Approache : Took a file that contains transaction list as input and then parsed the file to calculate the net amount.
 
 INPUT FILE :
@@ -37,7 +45,9 @@ OUTPUT :
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/1out.PNG?raw=true)
 
-2) Converting List of Tuples to dictionary : 
+**2) Converting List of Tuples to dictionary** : 
+
+***
 
 Objective : Convert a list of tuples into dictionary where data in lists with common keys have the the values concatenated and stored as values.
 
@@ -51,7 +61,9 @@ OUTPUT:
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/2out.PNG?raw=true)
 
-3) Operations on Sets : 
+**3) Operations on Sets **: 
+
+***
 
 Objective : Consider list of student for two different classes and then search for students present in both the classes and students who are not present in both the classes.
 
@@ -61,7 +73,9 @@ Approach : We took input from the user and then stored the students names in a s
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/3out.PNG?raw=true)
 
-4) Longest Substring without repeating : 
+**4) Longest Substring without repeating** : 
+
+***
 
 Objective : Get the longest substring from a string with no repetition characters. 
 
@@ -71,7 +85,9 @@ Approach : Took an input from the user and then intialized two empty strings. no
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/4out.PNG?raw=true)
 
-5) Management Systems:
+**5) Management Systems:**
+
+***
 
 Objective: This problem states us to use single and multiple inheritance and also makes us to use classes and there functioning.
 
@@ -83,7 +99,9 @@ Approach : We choose Flight Management System to explain the concepts. Here we u
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/5out.PNG?raw=true)
 
-6) Parse the page using Beautiful soup library : 
+**6) Parse the page using Beautiful soup library** : 
+
+***
 
 Objective: Try to crawl over a web page and get the details of a table related to States in U.S and their capitals. 
 
@@ -93,5 +111,13 @@ Approach: Her we got the content of the Webpage using request package. Then we U
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/6out.PNG?raw=true)
 
-VIDEO LINK:
+**VIDEO LINK:**
+
+***
+
 [Youtube Link](https://www.youtube.com/watch?v=ouFcNbP9P1E)
+
+**GitHub Code**: 
+
+***
+[code link](https://github.com/Nikhilkrishnas/pythonlab/tree/master/Lab1/code)
