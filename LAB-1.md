@@ -31,25 +31,25 @@ Solution :
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/1out.PNG?raw=true)
 
-2)
+2) Converting List of Tuples to dictionary : 
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/2.PNG?raw=true)
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/2out.PNG?raw=true)
 
-3)
+3) Operations on Sets : 
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/3.PNG?raw=true)
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/3out.PNG?raw=true)
 
-4)
+4) Longest Substring without repeating : 
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/4.PNG?raw=true)
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/4out.PNG?raw=true)
 
-5)
+5) Management Systems:
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/5i.PNG?raw=true)
 
@@ -57,7 +57,7 @@ Solution :
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/5out.PNG?raw=true)
 
-6)
+6) Parse the page using Beautiful soup library : 
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/6.PNG?raw=true)
 
