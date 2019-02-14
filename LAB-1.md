@@ -65,13 +65,17 @@ Approach : We took input from the user and then stored the students names in a s
 
 Objective : Get the longest substring from a string with no repetition characters. 
 
-Approach : Took an input from the user and then intialized two empty strings. 
+Approach : Took an input from the user and then intialized two empty strings. now we iterate through each character in the string and store it in substring 1 until there is a character which is repeated. when the character is repeated we calculate the length of the substring and check if it has maximum length. if so then we store the substring1 into substring 2 and change the maximum length and then clear the substring 1. And the process repeates until the loop ends. At last we get the longest substring with no repeating characters.
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/4.PNG?raw=true)
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/4out.PNG?raw=true)
 
 5) Management Systems:
+
+Objective: This problem states us to use single and multiple inheritance and also makes us to use classes and there functioning.
+
+Approach : We choose Flight Management System to explain the concepts. Here we used single inheritance where employee class inherits person class. So when ever an Employee class is created then person class is also created. And we have used multiple inheritance where passenger class inherits person class and also ticket class. 
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/5i.PNG?raw=true)
 
@@ -81,6 +85,13 @@ Approach : Took an input from the user and then intialized two empty strings.
 
 6) Parse the page using Beautiful soup library : 
 
+Objective: Try to crawl over a web page and get the details of a table related to States in U.S and their capitals. 
+
+Approach: Her we got the content of the Webpage using request package. Then we Used Beautiful Soup package to parse the html page and then we tried to retrieve table with specific class name. Then we stored that information in a output file with .html extension.
+
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/6.PNG?raw=true)
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/6out.PNG?raw=true)
+
+VIDEO LINK:
+[Youtube Link](https://www.youtube.com/watch?v=ouFcNbP9P1E)
