@@ -25,7 +25,7 @@
 
 The main objective of this lab assignment is to focus on basic python topics like list, classes, dictionary, inheritance etc. 
 
-**1) Transaction Problem **:
+**1) Transaction Problem ** :
 
 ***
 
@@ -61,9 +61,9 @@ OUTPUT:
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/2out.PNG?raw=true)
 
-**3) Operations on Sets **: 
+**3) Operations on Sets ** :  
 
-***
+*** 
 
 Objective : Consider list of student for two different classes and then search for students present in both the classes and students who are not present in both the classes.
 
@@ -85,7 +85,7 @@ Approach : Took an input from the user and then intialized two empty strings. no
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/Lab1/photos/4out.PNG?raw=true)
 
-**5) Management Systems:**
+**5) Management Systems: **
 
 ***
 
