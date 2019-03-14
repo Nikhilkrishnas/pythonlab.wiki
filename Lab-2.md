@@ -25,7 +25,7 @@
 
 The main objective of this lab assignment is to get hands on Machine Learning techniques and also on natural language processing techniques.
 
-**1) Different Learning Algorithm ** :
+**1) Different Learning Algorithm** :
 
 ***
 
