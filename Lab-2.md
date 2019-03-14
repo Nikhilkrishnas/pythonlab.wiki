@@ -44,7 +44,7 @@ The main objective of this lab assignment is to get hands on Machine Learning te
 
 **CODE** : 
 
-
+![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/lab2/screenshots/lab2ci.PNG?raw=true)
 
 **OUTPUT** : 
 
@@ -71,7 +71,9 @@ The main objective of this lab assignment is to get hands on Machine Learning te
 
 **CODE** : 
 
+![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/lab2/screenshots/lab2ciib.PNG?raw=true)
 
+![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/lab2/screenshots/lab2cii.PNG?raw=true)
 **OUTPUT**:
 
 ![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/lab2/screenshots/lab2i.PNG?raw=true)
@@ -99,6 +101,7 @@ The main objective of this lab assignment is to get hands on Machine Learning te
 
 **Code** :
 
+![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/lab2/screenshots/lab2ciii.PNG?raw=true)
 
 **Output** :
 
@@ -126,6 +129,7 @@ The main objective of this lab assignment is to get hands on Machine Learning te
 
 **Code**: 
 
+![](https://github.com/Nikhilkrishnas/pythonlab/blob/master/lab2/screenshots/lab2civ.PNG?raw=true)
 
 **Output**:
 
